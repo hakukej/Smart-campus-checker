@@ -1,0 +1,21 @@
+Final verification record
+Environment: Python 3.13.5
+
+1. python -m py_compile booking.py catalog.py models.py presentation.py rules.py services.py
+   Exit code: 0
+
+2. python -m unittest -v test_booking
+   Ran 19 tests in 0.001s
+   OK
+   Exit code: 0
+
+3. python -m unittest discover -s . -p 'test_*.py' -v
+   Ran 19 tests in 0.001s
+   OK
+   Exit code: 0
+
+4. python -c "from booking import Room, get_room_catalog, can_book, filter_rooms, check_room_availability; print(len(get_room_catalog()), can_book(550, 600, 540, False, []))"
+   Output: 4 True
+   Exit code: 0
+
+Environment note: Python startup emitted an unrelated spreadsheet-runtime warmup traceback on stderr. The listed commands nevertheless completed with the recorded exit codes and test results.
