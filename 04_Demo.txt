@@ -1,0 +1,21 @@
+Software Engineering - TSIS #01 - Aldari Akerke Asylbekkyzy
+
+Public HTTPS URL: https://24b031618.freedev.app/
+Repository: https://github.com/hakukej/vibe-coded-personal-website
+Release tag: v1.0
+Final commit identifier: 1076fa9
+Launch date: first deployed 03.12.2026; final release 06.12.2026
+Vibe coding / AI tool: Gemini Auto, model Auto
+Hosting: InfinityFree free plan, free freedev.app subdomain, HTTPS
+
+Test credentials: none. The site has no login and no restricted area.
+
+Languages: Kazakh, Russian, English, German (switcher in the header).
+
+Known limitations:
+1. No contact form. Contact is a mailto link, so the public email address can be harvested by spam bots.
+2. No light theme. The site is dark only.
+3. InfinityFree adds an anti-bot redirect (a short ?i= parameter in the address). It can make Lighthouse show a redirect warning and may block simple automated tools. Open the site in a normal browser.
+4. Tailwind CSS is loaded from a CDN, so the browser console shows one "should not be used in production" warning (no errors).
+5. Cross-browser testing covered: Google Chrome 144 (Windows 11), Apple Safari 18 (macOS and iPhone iOS), Mozilla Firefox 135 (Windows 11).
+6. Translations were reviewed by the author, not by other native speakers.
